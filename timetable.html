@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIME TABLE</title>
+</head>
+<body>
+    <H2 align="center">TIME TABLE</H2>
+    <table border="1" align="center" cellpadding="10">
+    <!-- 👉 Cell padding ka use table ke andar content aur cell border ke beech space dene ke liye hota hai. -->
+    <tr>
+        <th>DAY</th>
+        <TH>9-10</TH>
+        <th>10-11</th>
+        <th>11-12</th>
+        <th>12-1</th>
+        <th>1-2</th>
+    </tr>
+    <tr>
+        <td>monday</td>
+        <td>math</td>
+        <td>java</td>
+        <td rowspan="2">lab</td>
+        <td colspan="2">lunch</td>
+        <!-- colspan multiple columns ko merge karta hai, aur number batata hai kitni columns merge hongi
+
+        rowspan="2" ka matlab:
+➡️ Ye cell 2 rows (neeche tak) extend karega
+➡️ Matlab vertical merge 🔥
+Row horizontal hoti hai
+Rowspan horizontal row ko vertical direction me extend kar deta hai
+👉 Colspan (horizontal merge)
+ -->
+    </tr>
+    <tr>
+  <td>Tuesday</td>
+  <td>OS</td>
+  <td>DBMS</td>
+  <td>Math</td>
+  <td>Java</td>
+    </tr>
+    <tr>
+  <td>Wednesday</td>
+  <td colspan="2">Seminar</td>
+  <td>Java</td>
+  <td>OS</td>
+  <td>DBMS</td>
+    </tr>
+    <tr>
+  <td>Thursday</td>
+  <td>Math</td>
+  <td rowspan="2">Project</td>
+  <td>OS</td>
+  <td colspan="2">Lab</td>
+</tr> 
+<tr><td>Friday</td>
+  <td>DBMS</td>
+  <td>Java</td>
+  <td>Math</td>
+  <td>OS</td>
+</tr>
+
+    </table>
+</body>
+</html>
